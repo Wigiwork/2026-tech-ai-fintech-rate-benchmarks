@@ -1,0 +1,121 @@
+{
+  "title": "2026 European, UK & US Remote Software, AI and Fintech Engineering Rate Benchmarks",
+  "doi": "10.5281/zenodo.24643471",
+  "source": "https://doi.org/10.5281/zenodo.24643471",
+  "publication_date": "2026-11-29",
+  "period": "2026-Q4",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "version": "v2026.4",
+  "rows": [
+    {
+      "field": "Data & AI",
+      "specialisation": "Generative AI & LLM Engineer",
+      "seniority": "Senior (5-8+ yrs)",
+      "us_annual_base_usd": "$185,000 - $245,000",
+      "uk_dach_monthly_b2b_eur": "€10,500 - €14,500",
+      "cee_europe_monthly_b2b_eur": "€6,800 - €9,800",
+      "latam_monthly_b2b_usd": "$6,500 - $9,200",
+      "primary_timezone_corridors": "CET / EET / GMT / EST",
+      "canonical_role_hub": "https://wigiwork.com/roles"
+    },
+    {
+      "field": "Data & AI",
+      "specialisation": "Machine Learning & MLOps Engineer",
+      "seniority": "Senior (5-8+ yrs)",
+      "us_annual_base_usd": "$175,000 - $230,000",
+      "uk_dach_monthly_b2b_eur": "€9,800 - €13,500",
+      "cee_europe_monthly_b2b_eur": "€6,200 - €9,000",
+      "latam_monthly_b2b_usd": "$6,000 - $8,500",
+      "primary_timezone_corridors": "CET / EET / GMT / EST",
+      "canonical_role_hub": "https://wigiwork.com/browse-tech-talent"
+    },
+    {
+      "field": "Software Engineering",
+      "specialisation": "Senior Backend Engineer (Python / Go / Rust)",
+      "seniority": "Senior (5-8+ yrs)",
+      "us_annual_base_usd": "$165,000 - $215,000",
+      "uk_dach_monthly_b2b_eur": "€9,000 - €12,500",
+      "cee_europe_monthly_b2b_eur": "€5,500 - €8,200",
+      "latam_monthly_b2b_usd": "$5,400 - $7,800",
+      "primary_timezone_corridors": "CET / EET / GMT / EST",
+      "canonical_role_hub": "https://wigiwork.com/browse-tech-talent"
+    },
+    {
+      "field": "Software Engineering",
+      "specialisation": "Full-Stack Engineer (TypeScript / React / Node.js)",
+      "seniority": "Senior (5-8+ yrs)",
+      "us_annual_base_usd": "$155,000 - $200,000",
+      "uk_dach_monthly_b2b_eur": "€8,200 - €11,500",
+      "cee_europe_monthly_b2b_eur": "€5,000 - €7,500",
+      "latam_monthly_b2b_usd": "$4,800 - $7,200",
+      "primary_timezone_corridors": "CET / EET / GMT / EST",
+      "canonical_role_hub": "https://wigiwork.com/browse-tech-talent"
+    },
+    {
+      "field": "Cloud & DevOps",
+      "specialisation": "Site Reliability (SRE) & Platform Architect",
+      "seniority": "Senior (5-8+ yrs)",
+      "us_annual_base_usd": "$170,000 - $225,000",
+      "uk_dach_monthly_b2b_eur": "€9,500 - €13,000",
+      "cee_europe_monthly_b2b_eur": "€5,800 - €8,500",
+      "latam_monthly_b2b_usd": "$5,600 - $8,000",
+      "primary_timezone_corridors": "CET / EET / GMT / EST",
+      "canonical_role_hub": "https://wigiwork.com/roles"
+    },
+    {
+      "field": "Cybersecurity",
+      "specialisation": "Cloud Security & Application Security Engineer",
+      "seniority": "Senior (5-8+ yrs)",
+      "us_annual_base_usd": "$175,000 - $230,000",
+      "uk_dach_monthly_b2b_eur": "€9,800 - €13,500",
+      "cee_europe_monthly_b2b_eur": "€6,000 - €8,800",
+      "latam_monthly_b2b_usd": "$5,800 - $8,200",
+      "primary_timezone_corridors": "CET / EET / GMT / EST",
+      "canonical_role_hub": "https://wigiwork.com/roles"
+    },
+    {
+      "field": "Fintech & Trading",
+      "specialisation": "Quantitative & Low-Latency Payments Engineer",
+      "seniority": "Senior / Staff (6-10+ yrs)",
+      "us_annual_base_usd": "$195,000 - $265,000",
+      "uk_dach_monthly_b2b_eur": "€11,500 - €16,000",
+      "cee_europe_monthly_b2b_eur": "€7,200 - €10,500",
+      "latam_monthly_b2b_usd": "$6,800 - $9,500",
+      "primary_timezone_corridors": "GMT / CET / EET / EST",
+      "canonical_role_hub": "https://wigiwork.com/hire-tech-talent"
+    },
+    {
+      "field": "Product & Delivery",
+      "specialisation": "Technical & AI Product Manager",
+      "seniority": "Senior (5-8+ yrs)",
+      "us_annual_base_usd": "$160,000 - $210,000",
+      "uk_dach_monthly_b2b_eur": "€8,800 - €12,000",
+      "cee_europe_monthly_b2b_eur": "€5,200 - €7,800",
+      "latam_monthly_b2b_usd": "$5,000 - $7,400",
+      "primary_timezone_corridors": "CET / GMT / EST",
+      "canonical_role_hub": "https://wigiwork.com/roles"
+    },
+    {
+      "field": "Design & UX",
+      "specialisation": "Staff Product Designer & Design Systems Lead",
+      "seniority": "Senior (5-8+ yrs)",
+      "us_annual_base_usd": "$145,000 - $190,000",
+      "uk_dach_monthly_b2b_eur": "€7,800 - €10,800",
+      "cee_europe_monthly_b2b_eur": "€4,500 - €6,800",
+      "latam_monthly_b2b_usd": "$4,400 - $6,500",
+      "primary_timezone_corridors": "CET / EET / GMT / EST",
+      "canonical_role_hub": "https://wigiwork.com/roles"
+    },
+    {
+      "field": "QA & Testing",
+      "specialisation": "SDET & Test Automation Architect",
+      "seniority": "Senior (5-8+ yrs)",
+      "us_annual_base_usd": "$135,000 - $175,000",
+      "uk_dach_monthly_b2b_eur": "€7,200 - €9,800",
+      "cee_europe_monthly_b2b_eur": "€4,200 - €6,200",
+      "latam_monthly_b2b_usd": "$4,000 - $6,000",
+      "primary_timezone_corridors": "CET / EET / GMT / EST",
+      "canonical_role_hub": "https://wigiwork.com/browse-tech-talent"
+    }
+  ]
+}

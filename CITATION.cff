@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these benchmarks, please cite the original dataset."
+type: dataset
+title: "2026 European, UK & US Remote Software, AI and Fintech Engineering Rate Benchmarks"
+authors:
+  - name: "Wigiwork Inc. PBC."
+doi: "10.5281/zenodo.24643471"
+url: "https://doi.org/10.5281/zenodo.24643471"
+repository-code: "https://github.com/Wigiwork/2026-tech-ai-fintech-rate-benchmarks"
+date-released: 2026-11-29
+license: CC-BY-4.0
