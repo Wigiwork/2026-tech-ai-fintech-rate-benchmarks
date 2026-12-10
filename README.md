@@ -15,3 +15,9 @@ The [CSV](wigiwork_2026_european_uk_us_tech_ai_rates.csv) is the original Zenodo
 The source dataset was published on 2026-11-29 by Wigiwork Inc. PBC. Cite the [Zenodo record](https://doi.org/10.5281/zenodo.24643471) or use [CITATION.cff](CITATION.cff). Dataset license: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 [Research index](https://wigiwork.github.io/) · [Roles and skills](https://wigiwork.com/roles) · [Hire tech talent](https://wigiwork.com/hire-tech-talent)
+
+
+## Kaggle
+
+- [Wigiwork Inc. PBC on Kaggle](https://www.kaggle.com/organizations/wigiwork-inc-pbc)
+- [2026 European, UK & US Tech, AI & Fintech Rates](https://www.kaggle.com/datasets/wigiwork-inc-pbc/2026-european-uk-and-us-tech-ai-and-fintech-rates)
