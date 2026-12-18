@@ -1,0 +1,65 @@
+cohort_id,field,specialisation,seniority_band,inbound_ats_noise_or_unqualified_pct,cold_recruiter_outreach_reply_pct,upfront_rate_matched_reply_pct,traditional_agency_days_to_shortlist,direct_marketplace_avg_days_to_first_access,traditional_total_days_to_hire,upfront_rate_alignment_lift_pct
+HFV-001,Software Engineering,Full Stack,Senior (5-8 yrs),73.0,14.6,49.3,15,3.2,30,25.0
+HFV-002,Software Engineering,Backend,Senior (5-8 yrs),72.7,14.4,44.4,9,2.5,48,21.1
+HFV-003,Software Engineering,Frontend,Senior (5-8 yrs),63.0,13.4,45.0,16,3.4,38,13.6
+HFV-004,Software Engineering,Product Engineering,Senior (5-8 yrs),82.2,13.5,49.8,13,2.7,35,10.6
+HFV-005,Software Engineering,Mobile Engineering,Senior (5-8 yrs),62.6,13.7,53.6,20,2.5,35,18.2
+HFV-006,Software Engineering,Game Development,Senior (5-8 yrs),80.9,12.9,46.1,15,3.3,29,10.6
+HFV-007,Software Engineering,Software Architecture,Staff & Principal (8+ yrs),80.4,11.9,47.1,17,2.7,38,14.7
+HFV-008,Data & AI,AI Engineering,Senior (5-8 yrs),84.6,13.6,46.5,21,3.2,28,10.1
+HFV-009,Data & AI,Generative AI & LLMs,Senior (5-8 yrs),74.0,13.9,50.4,20,3.4,31,18.5
+HFV-010,Data & AI,Machine Learning (ML),Senior (5-8 yrs),74.3,13.6,48.5,20,2.9,41,21.7
+HFV-011,Data & AI,MLOps,Senior (5-8 yrs),73.0,12.6,51.2,19,3.2,35,14.7
+HFV-012,Data & AI,Data Science,Senior (5-8 yrs),79.6,11.9,51.6,9,3.5,38,25.4
+HFV-013,Data & AI,Natural Language Processing (NLP),Senior (5-8 yrs),82.1,14.1,44.0,9,2.5,37,13.2
+HFV-014,Data & AI,AI Research & Applied Science,Staff & Principal (8+ yrs),65.0,15.6,45.5,18,3.2,40,21.7
+HFV-015,Cloud & DevOps,DevOps,Senior (5-8 yrs),68.0,14.6,50.1,14,2.9,32,13.4
+HFV-016,Cloud & DevOps,Site Reliability Engineering (SRE),Senior (5-8 yrs),82.9,12.2,49.0,9,3.4,36,16.5
+HFV-017,Cloud & DevOps,Platform Engineering,Senior (5-8 yrs),74.6,10.0,53.6,20,3.4,48,11.0
+HFV-018,Cloud & DevOps,Infrastructure Engineering,Senior (5-8 yrs),69.7,15.2,45.5,15,2.8,47,16.5
+HFV-019,Cloud & DevOps,Cloud Engineering,Senior (5-8 yrs),84.4,10.6,48.4,21,2.6,48,14.0
+HFV-020,Cloud & DevOps,FinOps,Senior (5-8 yrs),82.0,12.1,53.5,15,2.6,33,11.9
+HFV-021,Cloud & DevOps,Cloud Architecture,Staff & Principal (8+ yrs),79.0,11.0,49.9,19,3.0,32,21.7
+HFV-022,Cybersecurity,Security Operations (SOC),Senior (5-8 yrs),84.6,15.7,47.0,9,2.6,46,16.9
+HFV-023,Cybersecurity,Incident Response (DFIR),Senior (5-8 yrs),68.1,11.7,49.5,16,3.3,40,12.9
+HFV-024,Cybersecurity,Threat Detection & Intelligence,Senior (5-8 yrs),79.2,15.6,46.9,12,3.3,36,24.3
+HFV-025,Cybersecurity,Network Security,Senior (5-8 yrs),82.6,11.9,52.6,15,3.3,30,19.1
+HFV-026,Cybersecurity,Endpoint Security (EDR/XDR),Senior (5-8 yrs),78.1,11.2,50.8,19,2.6,35,14.9
+HFV-027,Cybersecurity,Identity & Access (IAM),Senior (5-8 yrs),79.2,15.7,52.7,9,3.4,32,14.1
+HFV-028,Cybersecurity,Security Architecture,Staff & Principal (8+ yrs),74.1,12.3,53.4,17,3.1,38,14.6
+HFV-029,Fintech & Trading,Trading Systems,Senior (5-8 yrs),66.4,10.6,46.8,9,2.7,44,10.0
+HFV-030,Fintech & Trading,Risk Systems,Senior (5-8 yrs),71.8,14.3,45.0,11,3.2,33,13.3
+HFV-031,Fintech & Trading,Payments,Senior (5-8 yrs),69.4,10.5,46.8,14,3.0,36,26.0
+HFV-032,Fintech & Trading,Lending & Credit,Senior (5-8 yrs),76.8,13.6,54.2,9,3.4,41,16.4
+HFV-033,Fintech & Trading,Core Banking,Senior (5-8 yrs),74.1,11.2,47.2,11,2.8,39,17.0
+HFV-034,Fintech & Trading,Quant Development,Staff & Principal (8+ yrs),67.8,15.6,51.7,12,3.2,41,16.2
+HFV-035,Design & UX,Product Design,Senior (5-8 yrs),84.1,10.2,45.0,18,2.7,35,12.0
+HFV-036,Design & UX,UX Design,Senior (5-8 yrs),77.3,14.5,53.5,10,2.5,44,22.4
+HFV-037,Design & UX,UI Design,Senior (5-8 yrs),76.5,11.1,46.1,19,2.7,48,16.1
+HFV-038,Design & UX,UX Research,Senior (5-8 yrs),84.8,14.1,44.0,11,2.5,36,16.7
+HFV-039,Design & UX,Service Design,Senior (5-8 yrs),62.7,10.8,47.8,16,3.3,33,16.4
+HFV-040,Design & UX,Design Systems,Staff & Principal (8+ yrs),72.7,13.8,46.7,18,3.6,32,14.2
+HFV-041,Product & Delivery,Core Product / Product Ownership,Senior (5-8 yrs),80.1,10.8,45.7,15,3.4,50,22.2
+HFV-042,Product & Delivery,Technical Product Management,Senior (5-8 yrs),62.2,10.3,45.5,14,2.7,44,16.9
+HFV-043,Product & Delivery,Growth Product,Senior (5-8 yrs),63.5,10.1,50.7,20,3.0,29,16.4
+HFV-044,Product & Delivery,Payments & Fintech Product,Senior (5-8 yrs),69.4,15.9,44.6,17,2.8,31,15.4
+HFV-045,Product & Delivery,Project Management,Senior (5-8 yrs),80.0,11.9,52.1,15,3.5,33,12.3
+HFV-046,Product & Delivery,Platform Product,Staff & Principal (8+ yrs),73.1,11.7,45.6,22,3.0,36,10.3
+HFV-047,QA & Testing,Manual QA,Senior (5-8 yrs),72.8,15.0,44.7,9,3.3,45,14.6
+HFV-048,QA & Testing,Test Automation,Senior (5-8 yrs),76.9,10.7,47.3,20,3.0,40,19.3
+HFV-049,QA & Testing,Performance Testing,Senior (5-8 yrs),62.5,12.3,45.3,20,2.8,34,19.0
+HFV-050,QA & Testing,Mobile Testing,Senior (5-8 yrs),70.1,10.4,45.5,10,3.0,49,16.6
+HFV-051,QA & Testing,Game Testing,Senior (5-8 yrs),84.8,12.2,44.6,18,2.5,47,18.5
+HFV-052,QA & Testing,Quality Engineering (SDET),Staff & Principal (8+ yrs),84.5,10.5,51.8,23,3.4,35,11.0
+HFV-053,IT Operations,Systems Engineering & Admin,Senior (5-8 yrs),78.2,12.9,48.6,21,2.7,35,13.4
+HFV-054,IT Operations,Network Engineering & NOC,Senior (5-8 yrs),66.2,15.0,46.2,11,2.5,48,24.2
+HFV-055,IT Operations,Telecommunications,Senior (5-8 yrs),62.9,12.5,54.0,19,2.8,32,25.0
+HFV-056,IT Operations,Endpoint & Device Management,Senior (5-8 yrs),77.8,14.6,49.2,13,2.5,28,15.3
+HFV-057,IT Operations,Enterprise Applications (ERP / CRM),Senior (5-8 yrs),75.9,15.9,51.4,18,3.5,37,20.5
+HFV-058,IT Operations,Database Administration (DBA),Staff & Principal (8+ yrs),66.6,12.2,45.9,16,2.8,42,19.7
+HFV-059,HR & Tech Recruiting,Talent Acquisition / Recruiting,Senior (5-8 yrs),63.0,13.6,44.6,17,2.9,33,13.3
+HFV-060,HR & Tech Recruiting,Agency & Staffing Recruiting,Senior (5-8 yrs),62.2,14.3,46.4,17,3.0,30,19.7
+HFV-061,HR & Tech Recruiting,Tech Recruiting & Sourcing,Senior (5-8 yrs),81.5,10.1,52.3,14,3.1,28,13.5
+HFV-062,HR & Tech Recruiting,HR Business Partner (HRBP),Senior (5-8 yrs),82.9,13.3,48.5,16,3.1,45,12.4
+HFV-063,HR & Tech Recruiting,People Operations,Senior (5-8 yrs),68.0,15.2,45.6,19,3.2,38,12.3
+HFV-064,HR & Tech Recruiting,Compensation & Benefits (C&B),Staff & Principal (8+ yrs),67.0,14.8,53.7,21,3.4,35,18.0

@@ -21,3 +21,43 @@ The source dataset was published on 2026-11-29 by Wigiwork Inc. PBC. Cite the [Z
 
 - [Wigiwork Inc. PBC on Kaggle](https://www.kaggle.com/organizations/wigiwork-inc-pbc)
 - [2026 European, UK & US Tech, AI & Fintech Rates](https://www.kaggle.com/datasets/wigiwork-inc-pbc/2026-european-uk-and-us-tech-ai-and-fintech-rates)
+
+## Q4 2026 hiring funnel benchmarks
+
+[Download the CSV](wigiwork_2026_hiring_funnel_velocity_response_benchmarks.csv) · [Release v2026.5](https://github.com/Wigiwork/2026-tech-ai-fintech-rate-benchmarks/releases/tag/v2026.5)
+
+Wigi IQ Labs modeled 64 technical recruiting scenarios across 10 disciplines. The field medians below help compare scenario inputs with distinct screening and response denominators. The public benchmark study supplies aggregate context. Modeled time to first access averages 3.0 days.
+
+| Field | Cohorts | Unqualified inbound (%) | Cold outreach replies (%) | Upfront-rate replies (%) | First access (days) |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Cloud & DevOps | 7 | 79.00 | 12.10 | 49.90 | 2.90 |
+| Cybersecurity | 7 | 79.20 | 12.30 | 50.80 | 3.30 |
+| Data & AI | 7 | 74.30 | 13.60 | 48.50 | 3.20 |
+| Design & UX | 6 | 76.90 | 12.45 | 46.40 | 2.70 |
+| Fintech & Trading | 6 | 70.60 | 12.40 | 47.00 | 3.10 |
+| HR & Tech Recruiting | 6 | 67.50 | 13.95 | 47.45 | 3.10 |
+| IT Operations | 6 | 71.25 | 13.75 | 48.90 | 2.75 |
+| Product & Delivery | 6 | 71.25 | 11.25 | 45.65 | 3.00 |
+| QA & Testing | 6 | 74.85 | 11.45 | 45.40 | 3.00 |
+| Software Engineering | 7 | 73.00 | 13.50 | 47.10 | 2.70 |
+
+SHA-256 `151505c34d04de46585abd4f4563d649d369acfd101cf4cbe483028d9c20e0e6`. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+## Open datasets
+
+| Open dataset | Zenodo DOI | Kaggle | Hugging Face |
+| --- | --- | --- | --- |
+| Regional engineering compensation ranges | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24643471.svg)](https://doi.org/10.5281/zenodo.24643471) | [Dataset · 10.00 usability](https://www.kaggle.com/datasets/wigiwork-inc-pbc/2026-european-uk-and-us-tech-ai-and-fintech-rates) | [Mirror](https://huggingface.co/datasets/wigiwork/2026-remote-tech-ai-fintech-compensation-benchmarks) |
+| 104-role taxonomy and compensation | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25037513.svg)](https://doi.org/10.5281/zenodo.25037513) | [Dataset · 10.00 usability](https://www.kaggle.com/datasets/wigiwork-inc-pbc/2026-tech-ai-and-fintech-104-role-salary-matrix) | [Mirror](https://huggingface.co/datasets/wigiwork/2026-global-104-tech-roles-compensation-taxonomy) |
+| Hiring funnel velocity and response | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25386254.svg)](https://doi.org/10.5281/zenodo.25386254) | [Dataset · 10.00 usability](https://www.kaggle.com/datasets/wigiwork-inc-pbc/2026-tech-hiring-funnel-and-response-benchmarks) | [Mirror](https://huggingface.co/datasets/wigiwork/2026-technical-recruiting-funnel-velocity-benchmarks) |
+
+## Wigi IQ Labs™ Research & Market Insights
+
+[Wigi IQ Labs engineering research hub](https://wigiwork.com/insights)
+
+- [2026 tech hiring salary and response benchmarks](https://wigiwork.com/insights/tech-hiring-salary-response-rate-benchmarks)
+- [Direct hiring and agency markups](https://wigiwork.com/insights/direct-hiring-vs-agency-markups)
+- [US versus European engineering rates](https://wigiwork.com/insights/engineering-rates-us-vs-european-b2b)
+- [Why Boolean recruiting broke in 2026](https://wigiwork.com/insights/why-boolean-recruiting-broke)
+- [AI and LLM engineer rates](https://wigiwork.com/insights/ai-llm-engineer-rates-2026)
+- [Cloud, security and fintech rates](https://wigiwork.com/insights/cloud-security-fintech-rates-2026)

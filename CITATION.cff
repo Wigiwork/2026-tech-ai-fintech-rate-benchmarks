@@ -9,3 +9,19 @@ url: "https://doi.org/10.5281/zenodo.24643471"
 repository-code: "https://github.com/Wigiwork/2026-tech-ai-fintech-rate-benchmarks"
 date-released: 2026-11-29
 license: CC-BY-4.0
+references:
+  - type: dataset
+    title: "2026 Global Software, AI, Cybersecurity & Fintech Role Taxonomy and Compensation Matrix (104 Specializations)"
+    doi: 10.5281/zenodo.25037513
+  - type: dataset
+    title: "2026 Technical Recruiting Funnel & Response Velocity Benchmarks: Inbound ATS vs. Upfront-Rate Direct Hiring (64 Specialisations)"
+    doi: 10.5281/zenodo.25386254
+    authors:
+      - family-names: Feher
+        given-names: Anatolii
+        affiliation: Wigiwork Inc. PBC
+      - family-names: Tabbara
+        given-names: Ryan
+        affiliation: Wigiwork Inc. PBC
+    url: https://doi.org/10.5281/zenodo.25386254
+    license: CC-BY-4.0
