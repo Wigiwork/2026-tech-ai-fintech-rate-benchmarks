@@ -61,3 +61,9 @@ SHA-256 `151505c34d04de46585abd4f4563d649d369acfd101cf4cbe483028d9c20e0e6`. [CC 
 - [Why Boolean recruiting broke in 2026](https://wigiwork.com/insights/why-boolean-recruiting-broke)
 - [AI and LLM engineer rates](https://wigiwork.com/insights/ai-llm-engineer-rates-2026)
 - [Cloud, security and fintech rates](https://wigiwork.com/insights/cloud-security-fintech-rates-2026)
+
+## Leadership & Citation Identifiers
+
+Wigiwork Inc. PBC co-founders [Ryan Tabbara](https://www.linkedin.com/in/ryan-wigi/) (Founder, CEO & CTO) and Anatolii Feher, PhD (Co-Founder & Chief Scientist). [ORCID 0009-0007-4275-6905](https://orcid.org/0009-0007-4275-6905) · [Google Scholar](https://scholar.google.com/citations?user=2XeVWaMAAAAJ&hl=en) · Professional Member of ACM and member of INNS (XAI, AINE, ALR) and AAAI.
+
+[Wigi IQ Labs research](https://wigiwork.com/insights) · Zenodo [10.5281/zenodo.24643471](https://doi.org/10.5281/zenodo.24643471) · [10.5281/zenodo.25037513](https://doi.org/10.5281/zenodo.25037513) · [10.5281/zenodo.25386254](https://doi.org/10.5281/zenodo.25386254)
