@@ -53,6 +53,9 @@ SHA-256 `151505c34d04de46585abd4f4563d649d369acfd101cf4cbe483028d9c20e0e6`. [CC 
 
 ## Wigi IQ Labs™ Research & Market Insights
 
+**Flagship Paper (Dec 2026)**  
+[Explainable Skill Graphs vs Keyword ATS in Tech Hiring](https://wigiwork.com/insights/explainable-skill-graph-matching-upfront-rates) · [3-page technical whitepaper (PDF)](https://wigiwork.com/insights/papers/explainable-skill-graph-matching-upfront-rates.pdf)
+
 [Wigi IQ Labs engineering research hub](https://wigiwork.com/insights)
 
 - [2026 tech hiring salary and response benchmarks](https://wigiwork.com/insights/tech-hiring-salary-response-rate-benchmarks)
