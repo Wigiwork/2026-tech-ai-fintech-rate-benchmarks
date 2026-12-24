@@ -41,3 +41,13 @@ references:
         affiliation: "Wigiwork Inc. PBC"
     url: https://doi.org/10.5281/zenodo.25386254
     license: CC-BY-4.0
+  - type: dataset
+    title: "2027 AI Engineering Team TCO: 40 Hiring Corridors and Five Engagement Models"
+    authors:
+      - family-names: Feher
+        given-names: Anatolii
+        name-suffix: PhD
+        orcid: "https://orcid.org/0009-0007-4275-6905"
+        affiliation: "Wigiwork Inc. PBC — Wigi IQ Labs"
+    url: "https://github.com/Wigiwork/2026-tech-ai-fintech-rate-benchmarks/blob/main/wigiwork_2027_ai_engineering_team_tco_40_corridors.csv"
+    license: CC-BY-4.0

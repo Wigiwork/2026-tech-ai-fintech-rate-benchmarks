@@ -70,3 +70,17 @@ SHA-256 `151505c34d04de46585abd4f4563d649d369acfd101cf4cbe483028d9c20e0e6`. [CC 
 Wigiwork Inc. PBC co-founders [Ryan Tabbara](https://www.linkedin.com/in/ryan-wigi/) (Founder, CEO & CTO) and Anatolii Feher, PhD (Co-Founder & Chief Scientist). [ORCID 0009-0007-4275-6905](https://orcid.org/0009-0007-4275-6905) · [Google Scholar](https://scholar.google.com/citations?user=2XeVWaMAAAAJ&hl=en) · Professional Member of ACM and member of INNS (XAI, AINE, ALR) and AAAI.
 
 [Wigi IQ Labs research](https://wigiwork.com/insights) · Zenodo [10.5281/zenodo.24643471](https://doi.org/10.5281/zenodo.24643471) · [10.5281/zenodo.25037513](https://doi.org/10.5281/zenodo.25037513) · [10.5281/zenodo.25386254](https://doi.org/10.5281/zenodo.25386254)
+
+## 2027 AI engineering team TCO
+
+[40-corridor CSV](wigiwork_2027_ai_engineering_team_tco_40_corridors.csv) · [Executed TCO notebook](2027_AI_Engineering_Team_TCO_Model.ipynb)
+
+The six-engineer squad has one applied AI/LLM engineer, two senior backend engineers, one full-stack engineer, one cloud/Kubernetes SRE, and one application security engineer. The 40 corridor rows are planning scenarios. Dataset #1 supplies Q4 2026 regional asking bands, so a corridor row uses its regional proxy. The historical archives contain no city-level asking rates. Dataset #2 supplies modeled role midpoints and taxonomy identifiers as a separate reconciliation check.
+
+The source band sum uses the exact regional endpoints by role, weighted by headcount. The midpoint is the arithmetic center of that band, denominated annually. EUR monthly bands use a planning rate of USD 1.10 per EUR and twelve months. The US starts with annual base salary and the other source markets with monthly B2B asks. All engagement models share the regional scenario base for comparability. Moving an observed ask between payroll and B2B is an assumption.
+
+Direct FTE applies a modeled benefits and tax load. Contingency adds a one-time 20% of base to first-year loaded FTE. Vendor models add 25% or 40% to the scenario base. Direct B2B adds a $250 per engineer per month administration allowance, or $18,000 per squad annually. Start days are planning assumptions. Overlap uses 09:00–17:00 local hours on January 11, 2027, with London and Berlin simultaneously for UK/EU and New York for US Eastern. Model assumptions do not represent regional law, provider terms, or Wigiwork telemetry.
+
+Creator: Anatolii Feher, PhD (https://orcid.org/0009-0007-4275-6905), Wigiwork Inc. PBC — Wigi IQ Labs. SHA-256: ef93d0b45f455b53f5cf0836d9d2389f7745f96325e3511f37a909deeccbf0b7. License: CC BY 4.0.
+
+Historical archives: [Dataset #1](https://doi.org/10.5281/zenodo.24643471) and [Dataset #2](https://doi.org/10.5281/zenodo.25037513).
