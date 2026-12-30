@@ -50,6 +50,7 @@ SHA-256 `151505c34d04de46585abd4f4563d649d369acfd101cf4cbe483028d9c20e0e6`. [CC 
 | Regional engineering compensation ranges | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24643471.svg)](https://doi.org/10.5281/zenodo.24643471) | [Dataset · 10.00 usability](https://www.kaggle.com/datasets/wigiwork-inc-pbc/2026-european-uk-and-us-tech-ai-and-fintech-rates) | [Mirror](https://huggingface.co/datasets/wigiwork/2026-remote-tech-ai-fintech-compensation-benchmarks) |
 | 104-role taxonomy and compensation | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25037513.svg)](https://doi.org/10.5281/zenodo.25037513) | [Dataset · 10.00 usability](https://www.kaggle.com/datasets/wigiwork-inc-pbc/2026-tech-ai-and-fintech-104-role-salary-matrix) | [Mirror](https://huggingface.co/datasets/wigiwork/2026-global-104-tech-roles-compensation-taxonomy) |
 | Hiring funnel velocity and response | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25386254.svg)](https://doi.org/10.5281/zenodo.25386254) | [Dataset · 10.00 usability](https://www.kaggle.com/datasets/wigiwork-inc-pbc/2026-tech-hiring-funnel-and-response-benchmarks) | [Mirror](https://huggingface.co/datasets/wigiwork/2026-technical-recruiting-funnel-velocity-benchmarks) |
+| Engineering squad TCO (40 corridors) | [DOI 10.5281/zenodo.25779365](https://doi.org/10.5281/zenodo.25779365) | [Dataset](https://www.kaggle.com/datasets/wigiwork-inc-pbc/cross-border-engineering-squad-tco-40-corridors) | [Mirror](https://huggingface.co/datasets/wigiwork/cross-border-engineering-squad-tco-40-corridors) |
 
 ## Wigi IQ Labs™ Research & Market Insights
 
@@ -84,3 +85,5 @@ Direct FTE applies a modeled benefits and tax load. Contingency adds a one-time 
 Creator: Anatolii Feher, PhD (https://orcid.org/0009-0007-4275-6905), Wigiwork Inc. PBC — Wigi IQ Labs. SHA-256: ef93d0b45f455b53f5cf0836d9d2389f7745f96325e3511f37a909deeccbf0b7. License: CC BY 4.0.
 
 Historical archives: [Dataset #1](https://doi.org/10.5281/zenodo.24643471) and [Dataset #2](https://doi.org/10.5281/zenodo.25037513).
+
+Dataset #4: [Zenodo DOI](https://doi.org/10.5281/zenodo.25779365) · [Kaggle](https://www.kaggle.com/datasets/wigiwork-inc-pbc/cross-border-engineering-squad-tco-40-corridors) · [Hugging Face](https://huggingface.co/datasets/wigiwork/cross-border-engineering-squad-tco-40-corridors) · [Release v2026.6](https://github.com/Wigiwork/2026-tech-ai-fintech-rate-benchmarks/releases/tag/v2026.6)
