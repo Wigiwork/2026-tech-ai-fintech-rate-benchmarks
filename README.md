@@ -1,3 +1,5 @@
+> **Longitudinal Series Note:** This repository preserves the **Q4 2026** benchmark archive and releases (`v2026.4`–`v2026.6`). For the **2027** edition (`v2027.1`), see [Wigiwork/2027-tech-ai-fintech-rate-benchmarks](https://github.com/Wigiwork/2027-tech-ai-fintech-rate-benchmarks) and [wigiwork.github.io](https://wigiwork.github.io/).
+
 # Q4 2026 Tech, AI & Fintech Rate Benchmarks
 
 Wigiwork’s Q4 2026 snapshot covers 10 senior technical role benchmarks across four compensation markets. The ranges represent candidate asking compensation. They are useful as a reference for market discussions. The source publishes ranges and does not report sample sizes or percentiles.
